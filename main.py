@@ -32,7 +32,7 @@ def create_user(user: User):
     users.append(new_user)
 
     return {
-        "message": "User created successfully",
+        "message": "User created successfully Ajay",
         "data": new_user,
         "userdata": userdata
     }
